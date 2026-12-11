@@ -1,0 +1,30 @@
+Package: OptOTrials
+Type: Package
+Title: Optimal Two-Stage Designs for Ordered Categorical Outcomes
+Version: 1.1.1
+Date: 2026-12-11
+Authors@R: c(
+    person(given = "Yeonhee", family = "Park",
+           email = "yeonheepark@skku.edu",
+           role = c("aut","cre")),
+    person(given = "Yudi", family = "Wang", role = "aut"),
+    person(given = "Zhanpeng", family = "Xu", role = "aut"))
+Description: Functions to design and simulate optimal two-stage randomized
+    controlled trials (RCTs) with ordered categorical outcomes, using
+    rank-based tests and interim decision rules for futility and superiority,
+    following Park (2025) <doi:10.1371/journal.pone.0318211>. The functions
+    'rule()', 'op()' and 'design_table()' provide a single entry point for
+    constructing designs, evaluating their operating characteristics, and
+    tabulating several designs at once. The separate functions provided for
+    each combination of test statistic and stopping rule up to version 1.0.2
+    were deprecated in 1.0.3 and are removed here. Please see the package
+    reference manual and the vignette for details.
+License: GPL-3
+URL: https://github.com/yeonheepark/OptOTrials
+BugReports: https://github.com/yeonheepark/OptOTrials/issues
+Encoding: UTF-8
+Depends: R (>= 4.0)
+Imports: stats
+Suggests: knitr, rmarkdown, testthat (>= 3.0.0)
+VignetteBuilder: knitr
+RoxygenNote: 7.3.2
